@@ -1,0 +1,17 @@
+{
+  "name": "eurovizok-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React-інтерфейс магазину Eurovizok. Збірка кладе app.js у ../shop/static/shop/",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
